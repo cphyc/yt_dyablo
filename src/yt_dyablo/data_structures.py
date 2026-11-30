@@ -416,7 +416,7 @@ class DyabloDataset(Dataset):
             "pressure_unit": aexp**5,
             "energy_unit": aexp**2,
         }
-        print(aexp, units_override)
+
         if aexp != 1 and units_override is not None:
             for key, aexp_f in aexp_factors.items():
                 if key not in units_override:
@@ -564,7 +564,6 @@ class DyabloDataset(Dataset):
             periodicity = self.periodicity_override
         else:
             periodicity = (False, False, False)
-        print(periodicity)
 
         # Get cosmology
         if "aexp" in self.parameters and self.parameters["aexp"] > 0:
