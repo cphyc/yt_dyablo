@@ -366,7 +366,7 @@ class DyabloDataset(Dataset):
         domain_left_edge=None,
         domain_right_edge=None,
         domain_dimensions=None,
-        periodicity=None,
+        periodicity=(True, True, True),
         block_size=None,
         max_level=None,
     ):
@@ -392,7 +392,7 @@ class DyabloDataset(Dataset):
         domain_dimensions : array-like, optional
             Override for domain dimensions
         periodicity : tuple, optional
-            Periodicity for each dimension (default: (False, False, False))
+            Periodicity for each dimension (default: (True, True, True))
         block_size : tuple, optional
             Block size (N, M, L) - inferred from data if not provided
         max_level : int, optional
